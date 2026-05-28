@@ -1,0 +1,8 @@
+{
+    "userspace_version": "1.1",
+    "build_targets": [
+        ["keebio/kbo5000/rev1", "tehbilly"],
+        ["keebio/sinc/rev3", "tehbilly"],
+        ["ploopyco/trackball/rev1_007", "tehbilly"]
+    ]
+}

@@ -1,0 +1,3 @@
+CONSOLE_ENABLE = yes
+VIA_ENABLE = no
+RAW_ENABLE = yes
